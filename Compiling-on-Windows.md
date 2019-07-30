@@ -1,4 +1,4 @@
-> Note: since 2019-07-30 the `theforgottenserver.sln` MSVS project file is no longer configured for use with TFS SDK. Please follow [[Compiling on Windows (with vcpkg)|Compiling-on-Windows-(vcpkg)]] instead. The following tutorial applies to all versions until and including TFS SDK and master branch until commit c42d917.
+> Note: since 2019-07-30 the `theforgottenserver.sln` MSVS project file is no longer configured for use with TFS SDK. Please follow [[Compiling on Windows (with vcpkg)|Compiling-on-Windows-(vcpkg)]] instead. The following tutorial applies to all versions until and including TFS SDK and master branch until commit f1014a7.
 
 ***
 
