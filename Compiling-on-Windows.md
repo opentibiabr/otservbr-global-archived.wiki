@@ -13,13 +13,7 @@ To compile OTServBR-Global on Windows, you will need:
 Once you have downloaded the software listed in the step above, begin by installing Visual Studio and Boost C++ libraries. Extract TFS SDK anywhere on your computer and run the file "register_tfssdk_env.bat" to set the PATH environment variable for TFS SDK, so that the compiler can find the libraries once we get to compiling the source code. Move the file "register_boost_env.bat" from TFS SDK to the directory where you installed Boost C++ libraries and run it there (it should be in the directory called boost_1_62_0).
 
 ## 3. Download the source code
-If you have a Git client installed, you can clone the latest copy with this command:
-```
-git clone --depth 0 https://github.com/opentibiabr/OTServBR-Global.git
-cd OTServBR-Global
-```
-
-If you don't have a Git client installed, you can download the latest copy of The Forgotten Server from this URL: [stable source](https://github.com/opentibiabr/OTServBR-Global/archive/master.zip) or [nightly source](stable source](https://github.com/opentibiabr/OTServBR-Global/archive/develop.zip)
+Download the latest copy of OTServBR-Global (master) from this URL: https://github.com/opentibiabr/OTServBR-Global/archive/master.zip
 
 ## 4. Build
 Find the directory vc14 in the copy of OTServBR-Global that you downloaded, and open theforgottenserver.sln. This should launch Visual Studio, and you should be good to go.
