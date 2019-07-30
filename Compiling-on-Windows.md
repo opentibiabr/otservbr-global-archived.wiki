@@ -1,3 +1,7 @@
+> Note: since 2019-07-30 the `theforgottenserver.sln` MSVS project file is no longer configured for use with TFS SDK. Please follow [[Compiling on Windows (with vcpkg)|Compiling-on-Windows-(vcpkg)]] instead. The following tutorial applies to all versions until and including TFS SDK and master branch until commit c42d917.
+
+***
+
 ## 1. Download the required software
 To compile OTServBR-Global on Windows, you will need:
 - [Visual Studio 2017 Community](https://www.visualstudio.com/) (compiler)
