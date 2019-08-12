@@ -38,3 +38,7 @@ Choose one set of libraries, depending on the target platform and execute the fo
 1. Choose build configuration from the drop downs (Debug or Release and Win32 or x64). For best performance choose Release & x64.
 
 1. To start compiling **press F7**.
+
+---
+
+Tutorial based on [Compiling on Windows (vcpkg) @ forgottenserver](https://github.com/otland/forgottenserver/wiki/Compiling-on-Windows-%28vcpkg%29)
