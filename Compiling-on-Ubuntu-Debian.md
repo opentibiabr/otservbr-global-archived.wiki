@@ -7,7 +7,7 @@ apt -y install git cmake build-essential liblua5.2-dev libgmp3-dev libmysqlclien
 
 ## 2. Download the source code
 ```
-git clone --depth 0 https://github.com/opentibiabr/OTServBR-Global.git
+git clone --depth 1 https://github.com/opentibiabr/OTServBR-Global.git
 cd OTServBR-Global
 ```
 
