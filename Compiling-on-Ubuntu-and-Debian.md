@@ -7,8 +7,8 @@ apt-get install git cmake build-essential libboost-dev libboost-system-dev libbo
 
 ## 2. Download the source code
 ```
-git clone --depth 1 https://github.com/opentibiabr/OTServBR-Global.git
-cd OTServBR-Global
+git clone --depth 1 https://github.com/opentibiabr/otservbr-global.git
+cd otservbr-global
 ```
 
 ## 3. Checkout nightly branch (optional)
