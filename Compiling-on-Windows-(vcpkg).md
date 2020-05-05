@@ -15,7 +15,7 @@ If you prefer `cmd` (command prompt) click on your `Start` windows button or jus
 ```
 cd C:\
 ```
-Then you can safely proceed with configuring vcpkg
+Then you can safely proceed with configuring vcpkg:
 
 ```
 git clone https://github.com/Microsoft/vcpkg
