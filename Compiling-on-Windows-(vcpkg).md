@@ -41,7 +41,7 @@ Choose one set of libraries, depending on the target platform and execute the fo
 
 * Make libraries available to Visual Studio: 
 
-      ./vcpkg integrate install
+      .\vcpkg integrate install
 
 #### 5. Build
 
