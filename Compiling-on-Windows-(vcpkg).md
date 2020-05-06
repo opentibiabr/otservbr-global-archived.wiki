@@ -29,7 +29,7 @@ cd vcpkg
 
 #### 4. Install libraries
 
-Choose one set of libraries, depending on the target platform and execute the following in _Git Bash_ or _Powershell_:
+Choose one set of libraries, depending on the target platform and execute the following in _cmd_ or _Powershell_:
 
 * For 64-bit (x64) build:
 
