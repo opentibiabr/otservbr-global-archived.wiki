@@ -1,5 +1,7 @@
 ## 1. Install the required software
-The following command will install Git, CMake, a compiler and the libraries used by The Forgotten Server. Git will be used to download the source code, and CMake will be used to generate the build files.
+The following command will install Git, CMake, a compiler and the libraries used by OTServBR-Global. 
+
+Git will be used to download the source code, and CMake will be used to generate the build files.
 
 ```
 sudo apt install git cmake build-essential libboost-dev libboost-system-dev libboost-filesystem-dev libboost-iostreams-dev libcrypto++-dev liblua5.2-dev libluajit-5.1-dev libmysqlclient-dev libpugixml-dev libgmp3-dev clang-7 llvm-7-dev
