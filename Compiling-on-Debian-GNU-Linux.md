@@ -1,5 +1,7 @@
 OTServBR-Global requires at least gcc 5.0, which is available in Debian 9.
 
+**Debian 10 is not supported yet!**
+
 ## 1. Install the required software
 The following command will install Git, CMake, a compiler and the libraries used by OTServBR-Global. 
 
