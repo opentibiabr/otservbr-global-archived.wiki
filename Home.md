@@ -2,18 +2,17 @@ Welcome to the OTServBR-Global!
 
 
 ## Client Features
-[ ] test
 * XP Analyser
-* Market
-* Store
-* Quick Looting
-* Quest Tracker
+* Market (done)
+* Store (done)
+* Quick Looting (done)
+* Quest Tracker (done)
 * Drop Tracker
-* Daily Reward
+* Daily Reward (done)
 * Umbral Creation
 * Loot Analyser
 * Loyalty
-* Imbuing
+* Imbuing (done)
 * Cyclopedia (Items, Bestiary, Charms and Map)
 * Party Tracker
-* Inspect System
+* Inspect System (done)
