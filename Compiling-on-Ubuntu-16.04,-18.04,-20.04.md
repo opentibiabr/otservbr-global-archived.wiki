@@ -6,7 +6,7 @@ The following command will install Git, CMake, a compiler and the libraries used
 Git will be used to download the source code, and CMake will be used to generate the build files.
 
 ```
-sudo apt-get install git cmake build-essential ca-certificates libcurl4-openssl-dev libjsoncpp-dev libboost-date-time-dev libboost-system-dev libboost-filesystem-dev libboost-iostreams-dev libcrypto++-dev libgmp-dev liblua5.2-dev libluajit-5.1-dev libmysqlclient-dev libpugixml-dev zlib1g-dev
+sudo apt-get install git cmake build-essential ca-certificates libcurl4-openssl-dev libjsoncpp-dev libboost-date-time-dev libboost-system-dev libboost-filesystem-dev libboost-iostreams-dev libcrypto++-dev libgmp-dev liblua5.2-dev libluajit-5.1-dev libmysqlclient-dev libpugixml zlib1g-dev
 ```
 
 ## 2. Download the source code
