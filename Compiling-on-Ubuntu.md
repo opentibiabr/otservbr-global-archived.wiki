@@ -1,4 +1,4 @@
-Supported Versions: 16.04, 18.04, 20.04
+Supported Versions: 18.04, 20.04
 
 ## 1. Install the required software
 The following command will install Git, CMake, a compiler and the libraries used by OTServBR-Global. 
