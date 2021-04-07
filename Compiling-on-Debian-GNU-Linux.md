@@ -10,6 +10,16 @@ sudo apt-get install git cmake build-essential ca-certificates libcurl4-openssl-
 ```
 Replace `libmariadb-dev-compat` with `libmysqlclient-dev` on Debian 8 and below.
 
+Install spdlog (do not use the apt-get install spdlog as it is in an very old version)
+
+```
+git clone --depth 1 --branch v1.8.2 https://github.com/gabime/spdlog.git
+cd spdlog && mkdir build && cd build
+cmake .. && make -j && sudo make install
+```
+
+
+
 ## 2. Download the source code
 ```
 git clone --depth 1 https://github.com/opentibiabr/otservbr-global.git
