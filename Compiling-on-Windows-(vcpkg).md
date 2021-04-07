@@ -31,13 +31,7 @@ cd vcpkg
 
 Choose one set of libraries, depending on the target platform and execute the following in _cmd_ or _Powershell_:
 
-* For 64-bit (x64) build:
-
-      .\vcpkg install --triplet x64-windows boost-asio boost-filesystem boost-iostreams boost-lockfree boost-system boost-variant cryptopp curl jsoncpp libmariadb luajit mpir pugixml
-
-* For 32-bit (Win32) build:
-
-      .\vcpkg install boost-asio boost-filesystem boost-iostreams boost-lockfree boost-system boost-variant cryptopp curl jsoncpp libmariadb luajit mpir pugixml
+      .\vcpkg install boost-asio boost-filesystem boost-iostreams boost-lockfree boost-system boost-variant cryptopp curl jsoncpp libmariadb luajit mpir pugixml spdlog
 
 * Make libraries available to Visual Studio: 
 
