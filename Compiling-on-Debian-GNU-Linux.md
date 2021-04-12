@@ -1,44 +1,42 @@
 OTServBR-Global requires at least gcc 5.0, which is available in Debian 9.
 
 ## 1. Install the required software
+
 The following command will install Git, CMake, a compiler and the libraries used by OTServBR-Global. 
 
 Git will be used to download the source code, and CMake will be used to generate the build files.
 
 ```
-sudo apt-get install git cmake build-essential ca-certificates libcurl4-openssl-dev libjsoncpp-dev libboost-date-time-dev libboost-system-dev libboost-filesystem-dev libboost-iostreams-dev libcrypto++-dev libgmp-dev liblua5.2-dev libluajit-5.1-dev libmariadb-dev-compat libpugixml-dev zlib1g-dev
-```
-Replace `libmariadb-dev-compat` with `libmysqlclient-dev` on Debian 8 and below.
-
-Install spdlog
-
-```
-git clone --depth 1 --branch v1.8.2 https://github.com/gabime/spdlog.git
-cd spdlog && mkdir build && cd build
-cmake .. && make -j && sudo make install
+sudo apt-get update && sudo apt-get install git cmake build-essential libluajit-5.1-dev zip
 ```
 
+Install vcpkg
 
+```
+git clone https://github.com/microsoft/vcpkg
+cd vcpkg
+./bootstrap-vcpkg.sh
+cd ..
+```
 
 ## 2. Download the source code
+
 ```
 git clone --depth 1 https://github.com/opentibiabr/otservbr-global.git
 cd otservbr-global
 ```
 
 ## 3. Checkout nightly branch (optional)
+
 ```
 git checkout develop
 ```
 
-## 4. Generate the build files
+## 4. Configure and build
+
 ```
 mkdir build && cd build
-cmake ..
-```
-
-## 5. Build
-```
+cmake -DCMAKE_TOOLCHAIN_FILE=../../vcpkg/scripts/buildsystems/vcpkg.cmake ..
 make -j`nproc`
 ```
 
