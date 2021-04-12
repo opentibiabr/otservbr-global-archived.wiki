@@ -9,11 +9,12 @@ Git will be used to download the source code, and CMake will be used to generate
 sudo apt-get install git cmake build-essential ca-certificates libcurl4-openssl-dev libjsoncpp-dev libboost-date-time-dev libboost-system-dev libboost-filesystem-dev libboost-iostreams-dev libcrypto++-dev libgmp-dev liblua5.2-dev libluajit-5.1-dev libmysqlclient-dev libpugixml-dev zlib1g-dev
 ```
 
-Install Spdlog
+Install spdlog
 
 ```
 git clone --depth 1 --branch v1.8.2 https://github.com/gabime/spdlog.git
 cd spdlog && mkdir build && cd build
+cmake .. && make -j && sudo make install
 ```
 
 ## 2. Download the source code
