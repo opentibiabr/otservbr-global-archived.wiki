@@ -40,6 +40,10 @@ cmake -DCMAKE_TOOLCHAIN_FILE=../../vcpkg/scripts/buildsystems/vcpkg.cmake ..
 make -j`nproc`
 ```
 
+> -- Running vcpkg install 
+
+**This step will take a long time on the first run, as it needs to download and install all the dependencies, so be patient!**
+
 ---
 
 Tutorial based on [Compiling on Debian GNU Linux @ forgottenserver](https://github.com/otland/forgottenserver/wiki/Compiling-on-Debian-GNU-Linux)
