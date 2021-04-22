@@ -39,11 +39,11 @@ Choose one set of libraries, depending on the target platform and execute the fo
 
 #### 5. Build
 
-1. **Open `vc14/otservbr-global.vcxproj`**. This should launch Visual Studio.
+1. Open Visual Studio. In "**Get started**", select "**Open a local folder**" and open the server main folder.
 
-1. Choose build configuration from the drop downs (Debug or Release and Win32 or x64). For best performance choose Release & x64.
+2. Wait for the Visual Studio to load. It will automatically generate the cmake cache, make sure you have all libs installed in vcpkg, as it will check them during the first installation of cmake (Be patient, the first cache may take a few minutes).
 
-1. To start compiling **press F7**.
+3. After the cmake cache is successfully generated, you can compile the server by going to the menu **Build** and choose **Build All**.
 
 ---
 
