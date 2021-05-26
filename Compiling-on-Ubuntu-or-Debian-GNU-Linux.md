@@ -1,4 +1,10 @@
-OTServBR-Global requires at least gcc 5.0, which is available in Debian 9.
+# OTServBR-Global
+
+## Supported OS
+
+- Windows 10
+- Ubuntu 18.04 and 20.04
+- Debian 10
 
 ## 1. Install the required software
 
