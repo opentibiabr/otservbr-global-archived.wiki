@@ -38,7 +38,15 @@ cd otservbr-global
 git checkout develop
 ```
 
-## 4. Configure and build
+## 4. Folder structure
+
+```
+.
+├── otservbr-global
+└── vcpkg
+```
+
+## 5. Configure and build
 
 ```
 mkdir build && cd build
