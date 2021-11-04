@@ -46,5 +46,3 @@ Choose one set of libraries, depending on the target platform and execute the fo
 3. After the cmake cache is successfully generated, you can compile the server by going to the menu **Build** and choose **Build All**.
 
 ---
-
-Tutorial based on [Compiling on Windows (vcpkg) @ forgottenserver](https://github.com/otland/forgottenserver/wiki/Compiling-on-Windows-%28vcpkg%29)
