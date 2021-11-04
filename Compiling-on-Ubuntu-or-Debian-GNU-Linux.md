@@ -4,7 +4,7 @@
 
 - Windows 10
 - Ubuntu 18.04 and 20.04
-- Debian 10
+- Debian 10 and 11
 
 ## 1. Install the required software
 
@@ -59,5 +59,3 @@ make -j`nproc`
 **This step will take a long time on the first run, as it needs to download and install all the dependencies, so be patient!**
 
 ---
-
-Tutorial based on [Compiling on Debian GNU Linux @ forgottenserver](https://github.com/otland/forgottenserver/wiki/Compiling-on-Debian-GNU-Linux)
